@@ -20,8 +20,6 @@ Performed in Jupyter Notebook:
 - Converted cost and rating columns to numeric
 - Exported cleaned dataset to CSV
 
-## 📷 Sample Visual
-![Dashboard Screenshot)
 
 ## 🚀 How to Use
 1. Open the notebook `EDA_Zomato.ipynb` to see data preparation steps
